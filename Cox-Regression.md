@@ -1,0 +1,3 @@
+The Cox regression shows that credit limit is the most important predictor of time to first payment delay. Low limit customers have the highest risk, followed by medium limit customers. Male and married customers show slightly higher delay risk, while age and education have weaker effects after adjustment. The hazard ratio plot should show the largest risk increase for Low Limit and Medium Limit groups, making credit limit segmentation especially important for credit card risk management.
+
+<img width="637" height="388" alt="image" src="https://github.com/user-attachments/assets/2d1371ea-9730-4735-8acb-ee3711464a90" />
