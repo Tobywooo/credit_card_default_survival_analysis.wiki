@@ -1,0 +1,4 @@
+<img width="441" height="348" alt="image" src="https://github.com/user-attachments/assets/36119bf8-949f-4f81-a7e0-f2fa568f50bb" />
+<img width="441" height="348" alt="image" src="https://github.com/user-attachments/assets/9623e38c-de31-4bb5-aa45-f421add2d552" />
+
+The partial effects plots show how predicted survival changes when selected variables are varied while holding other model variables constant. LIMIT_BAL_group has a strong and significant partial effect. Low Limit customers show the steepest decline in survival probability, indicating the highest risk of first payment delay. In contrast, age groups <30 and 50+ do not show significant partial effects compared with the baseline group 30–39, since their hazard ratios are close to 1 and their p values are above 0.05. Therefore, credit limit group is a significant predictor of time to first delay, while some age categories show little to no adjusted effect. 
